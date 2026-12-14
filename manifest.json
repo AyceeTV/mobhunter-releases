@@ -1,0 +1,32 @@
+{
+ "format": 1,
+ "version": "0.9.1",
+ "date": "2026-12-14",
+ "notes": [
+  "Koop für bis zu vier Jäger, mit Lobby-Code oder offener Liste",
+  "Der Lobby-Server läuft jetzt dauerhaft",
+  "Truppen-Animationen sparen Leistung, das Spiel ist rund 40 MB kleiner"
+ ],
+ "exe": "Mobhunter.exe",
+ "args": [],
+ "status_host": "178.105.139.92:8765",
+ "files": [
+  {
+   "path": "Mobhunter.exe",
+   "size": 166575296,
+   "sha256": "09992d07759f9a105e8343a2976807b7e3db7b019ea266a1bda5143c676921f4",
+   "url": "",
+   "gz_size": 90166072,
+   "parts": [
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.9.1/Mobhunter.exe.gz.000",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.9.1/Mobhunter.exe.gz.001"
+   ]
+  }
+ ],
+ "launcher": {
+  "version": "1.0.0",
+  "size": 5032448,
+  "sha256": "bf7c0be2695ba6f03bc2098de37196a5f3d40fdab0e492595d78beed9ed0a3b9",
+  "url": "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.9.1/MobhunterLauncher.exe"
+ }
+}
