@@ -1,11 +1,15 @@
 {
  "format": 1,
- "version": "0.9.1",
+ "version": "0.10.0",
  "date": "2026-12-14",
  "notes": [
-  "Koop für bis zu vier Jäger, mit Lobby-Code oder offener Liste",
-  "Der Lobby-Server läuft jetzt dauerhaft",
-  "Truppen-Animationen sparen Leistung, das Spiel ist rund 40 MB kleiner"
+  "Längere Runden: Leicht 20, Normal 40, Schwer 80, in der letzten wartet der Endboss",
+  "Nach dem Sieg freiwillig weiterspielen bis Runde 100",
+  "Ruhiger Anfang zum Aufbauen, später wird es Runde für Runde härter",
+  "Fünf neue Wesen und Zwischenbosse in jeder zehnten Runde",
+  "Wesen bewegen sich neu: Schleime fließen, Hopsel springen, Schwere stampfen",
+  "Risssplitter sammeln für kommende Helden und Spezial-Maps",
+  "Kristallschlucht repariert: Kristall und Startpunkt stecken nicht mehr im Fels"
  ],
  "exe": "Mobhunter.exe",
  "args": [],
@@ -13,13 +17,13 @@
  "files": [
   {
    "path": "Mobhunter.exe",
-   "size": 166575296,
-   "sha256": "09992d07759f9a105e8343a2976807b7e3db7b019ea266a1bda5143c676921f4",
+   "size": 166589472,
+   "sha256": "f4c028df386c3354c392adec9399a3adeade78109e1b5b71a8f96303eee232b8",
    "url": "",
-   "gz_size": 90166072,
+   "gz_size": 90178785,
    "parts": [
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.9.1/Mobhunter.exe.gz.000",
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.9.1/Mobhunter.exe.gz.001"
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.10.0/Mobhunter.exe.gz.000",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.10.0/Mobhunter.exe.gz.001"
    ]
   }
  ],
