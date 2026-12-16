@@ -1,13 +1,13 @@
 {
  "format": 1,
- "version": "0.12.0",
+ "version": "0.13.3",
  "date": "2026-12-16",
  "notes": [
-  "Neues Hauptmenü: dein Held steht auf der leuchtenden Plattform, Spielen startet direkt.",
-  "Kopfzeile mit Reitern für Helden, Truppen, Maps, Koop und Optionen.",
-  "Neues HUD: Rundenleiste oben, Heldenleiste mit Fähigkeiten unten, Abklingzeit läuft als Kreis ab.",
-  "Jede Welle wird angesagt, der Endboss bekommt eine eigene Leiste.",
-  "Pause mit dem Riss, alle anderen Fenster im neuen Glas-Look."
+  "Sturmrufer hält Gegner nicht mehr fest: Der Windstoß schiebt sanft zurück und wird bei Dauerbeschuss schwächer.",
+  "Über jeder Truppe, die du aufwerten kannst, leuchtet jetzt ein pinkes Abzeichen.",
+  "Der Auto-Held kümmert sich zuerst um die Wesen und setzt seine Superfähigkeit selbst ein.",
+  "Neuer Ton: Ansager, Heldenstimmen und frische Soundeffekte.",
+  "Kollisionen: Wasser, Felsen, Bäume und der Kartenrand halten dich jetzt auf, Brücken sind begehbar."
  ],
  "exe": "Mobhunter.exe",
  "args": [],
@@ -15,13 +15,14 @@
  "files": [
   {
    "path": "Mobhunter.exe",
-   "size": 169505248,
-   "sha256": "6d54e2bf360adbfcf313b22d44752d4e35fe2d7a664d036c6b0a6a8ed4d82b38",
+   "size": 188412656,
+   "sha256": "88bcb7ecbf160adc7030b15e7ffa2d5c9450f8be5114a8f4ba0a799aa138bb18",
    "url": "",
-   "gz_size": 92976891,
+   "gz_size": 111427134,
    "parts": [
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.12.0/Mobhunter.exe.gz.000",
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.12.0/Mobhunter.exe.gz.001"
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.13.3/Mobhunter.exe.gz.000",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.13.3/Mobhunter.exe.gz.001",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.13.3/Mobhunter.exe.gz.002"
    ]
   }
  ],
