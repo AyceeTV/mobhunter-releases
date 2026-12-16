@@ -1,13 +1,14 @@
 {
  "format": 1,
- "version": "0.15.0",
+ "version": "0.16.0",
  "date": "2026-12-16",
  "notes": [
-  "Juno und Kaito sind spielbar, jeweils mit eigenen Fähigkeiten und Talenten.",
-  "Juno schießt mit dem Nietblaster und schickt Kampfdrohnen los, ihr R ist ein ganzer Drohnenschwarm.",
-  "Kaito sticht blitzschnell mit zwei Dolchen, springt hinter Wesen und jagt mit R bis zu acht von ihnen nacheinander.",
-  "Freischalten über den Risspass oder Kisten. Zum Testen gibt es auf der Heldenseite einen Knopf.",
-  "Die beiden tragen vorerst umgefärbte Figuren, eigene Modelle kommen später."
+  "Neuer Modus Expedition: endlose Wellen, die Map wächst mit, Speichern nach jeder Welle",
+  "Kristall gefallen? In der Expedition mit Risssplittern freikaufen und weiterspielen",
+  "Barrikaden auf dem Weg und Veteranenränge für Truppen auf Höchststufe",
+  "Neuer Modus Duell: einer verteidigt, der andere plant als Rissmeister die Wellen",
+  "Duell online oder zum Üben gegen den Computer",
+  "Dazu alles aus 0.15.1: Tutorial mit Brix und Wegpfeile am Boden"
  ],
  "exe": "Mobhunter.exe",
  "args": [],
@@ -15,14 +16,14 @@
  "files": [
   {
    "path": "Mobhunter.exe",
-   "size": 188796768,
-   "sha256": "b354762f00b544d53920f29aa98eddeb8200c980feeae573250a0893de4460d9",
+   "size": 188887416,
+   "sha256": "985da3055444c94338725fae375a11336dd7bab82f11bfc442b8213a7521b2fe",
    "url": "",
-   "gz_size": 111529613,
+   "gz_size": 111617046,
    "parts": [
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.15.0/Mobhunter.exe.gz.000",
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.15.0/Mobhunter.exe.gz.001",
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.15.0/Mobhunter.exe.gz.002"
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.16.0/Mobhunter.exe.gz.000",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.16.0/Mobhunter.exe.gz.001",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.16.0/Mobhunter.exe.gz.002"
    ]
   }
  ],
