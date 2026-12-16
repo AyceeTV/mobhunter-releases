@@ -1,16 +1,13 @@
 {
  "format": 1,
- "version": "0.11.0",
- "date": "2026-12-14",
+ "version": "0.12.0",
+ "date": "2026-12-16",
  "notes": [
-  "Rissgaben: alle fünf Runden eine von drei wählen und deinen Weg einschlagen (Jäger, Wacht oder Handel)",
-  "Rissknoten wachsen neben dem Weg: mit dem Helden zerschlagen, sonst platzen sie",
-  "Schmiede im Handelshaus: Gold in Schaden, Tempo und Kristall-Leben stecken",
-  "Übersicht statt Bau-Modus, dazu Auto-Modus für den Helden (Taste H)",
-  "Das Handelshaus geht nur noch auf, wenn du selbst hinläufst",
-  "Aufwerten neu: beide Wege nebeneinander, mit Vorher und Nachher",
-  "Anzeige aufgeräumt, nichts überlappt mehr",
-  "Neue Grafik: dichte Wiese, Farne, Blumen, Schilf, weiche Schatten, Hügel am Horizont"
+  "Neues Hauptmenü: dein Held steht auf der leuchtenden Plattform, Spielen startet direkt.",
+  "Kopfzeile mit Reitern für Helden, Truppen, Maps, Koop und Optionen.",
+  "Neues HUD: Rundenleiste oben, Heldenleiste mit Fähigkeiten unten, Abklingzeit läuft als Kreis ab.",
+  "Jede Welle wird angesagt, der Endboss bekommt eine eigene Leiste.",
+  "Pause mit dem Riss, alle anderen Fenster im neuen Glas-Look."
  ],
  "exe": "Mobhunter.exe",
  "args": [],
@@ -18,13 +15,13 @@
  "files": [
   {
    "path": "Mobhunter.exe",
-   "size": 166653232,
-   "sha256": "bb8029397754b3477b264518cbf6223772c7d8c6f0b52536c58cd83bd97c1d8c",
+   "size": 169505248,
+   "sha256": "6d54e2bf360adbfcf313b22d44752d4e35fe2d7a664d036c6b0a6a8ed4d82b38",
    "url": "",
-   "gz_size": 90235652,
+   "gz_size": 92976891,
    "parts": [
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.11.0/Mobhunter.exe.gz.000",
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.11.0/Mobhunter.exe.gz.001"
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.12.0/Mobhunter.exe.gz.000",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.12.0/Mobhunter.exe.gz.001"
    ]
   }
  ],
