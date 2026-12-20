@@ -1,13 +1,14 @@
 {
  "format": 1,
- "version": "0.17.3",
- "date": "2026-12-16",
+ "version": "0.19.0",
+ "date": "2026-12-20",
  "notes": [
-  "Fehler behoben: Auf der Startseite verschwand die rechte Spalte mit Map und Spielmodus.",
-  "Gegner sterben jetzt sichtbar: Läufer kippen um, Hopsel überschlagen sich, Glibbs zerfließen, Flieger stürzen ab.",
-  "Bosse gehen mit Zeitlupe und einer Kette von Explosionen zu Boden.",
-  "Münzen fliegen beim Besiegen zur Goldanzeige, Gold zählt weich hoch.",
-  "Menüs gleiten beim Reiterwechsel, Knöpfe federn beim Klicken."
+  "Neu: Story-Modus im Menü unter „Story“, mit drei Spielständen",
+  "Kapitel 1 „Der erste Riss“: die Grünmark mit zwei Städten, Wegkristallen und zwei Dungeons",
+  "Finale gegen Vexa am Rand des Risses, ein Bosskampf in drei Phasen",
+  "Kopfgeldbretter in beiden Städten mit sechs Elite-Wesen",
+  "Neun Talismane, zwei kannst du gleichzeitig tragen",
+  "Tag und Nacht, Tiere in der Welt und Leute mit eigenem Tagesablauf"
  ],
  "exe": "Mobhunter.exe",
  "args": [],
@@ -15,14 +16,14 @@
  "files": [
   {
    "path": "Mobhunter.exe",
-   "size": 189344376,
-   "sha256": "ef6eac7eb1b7bf7116c77a0d87d17f4ac1bb5a46982c32647841beb85d1b7568",
+   "size": 190454824,
+   "sha256": "00959fcd5208cc162c59a8179e20574fa0d10a8acfd9183bfcaa1df14177f7be",
    "url": "",
-   "gz_size": 112058575,
+   "gz_size": 113140215,
    "parts": [
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.17.3/Mobhunter.exe.gz.000",
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.17.3/Mobhunter.exe.gz.001",
-    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.17.3/Mobhunter.exe.gz.002"
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.19.0/Mobhunter.exe.gz.000",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.19.0/Mobhunter.exe.gz.001",
+    "https://raw.githubusercontent.com/AyceeTV/mobhunter-releases/build-0.19.0/Mobhunter.exe.gz.002"
    ]
   }
  ],
